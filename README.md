@@ -62,3 +62,12 @@ sahne-dj
 ## 📄 Lisans
 
 © 2026 **Oğuz Ertürk**. Tüm hakları saklıdır.
+
+
+## ☕ Projeye Destek Ol
+
+Sahne DJ projesinin geliştirilmesine katkıda bulunmak isterseniz:
+
+- **Banka:** Ziraat Bankası
+- **Alıcı:** Oğuz Ertürk
+- **IBAN:** `TR0001004007107314115006`
