@@ -545,7 +545,8 @@ class TransitionsCloneApp:
             b.pack(side='left', padx=4, pady=4)
             self.tab_buttons[tab_id] = b
 
-        tk.Button(self.header, text='☕ DESTEK OL', bg='#2c2c3e', fg='#ffbe0b', font=('Arial', 9, 'bold'), relief='flat', padx=10, command=self.show_donate).pack(side='right', padx=6, pady=4)
+        tk.Button(self.header, text='☕ DESTEK OL', bg='#ffbe0b', fg='#121218', font=('Arial', 9, 'bold'), relief='flat', padx=12, pady=3, command=self.show_donate).pack(side='left', padx=16, pady=4)
+
         tk.Button(self.header, text='HAKKINDA', bg='#2c2c3e', fg='#00f2fe', font=('Arial', 9, 'bold'), relief='flat', padx=10, command=self.show_about).pack(side='right', padx=6, pady=4)
         self.btn_rec = tk.Button(self.header, text='● REC', bg='#2c2c3e', fg='#ff4b2b', font=('Arial', 9, 'bold'), relief='flat', padx=12, command=self.toggle_record)
         self.btn_rec.pack(side='right', padx=18, pady=4)
